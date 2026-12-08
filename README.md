@@ -91,8 +91,8 @@ President's List · Dean's List · STEM Scholar
 ## GitHub activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sophieLe256&show_icons=true&theme=transparent&hide_border=true&title_color=6f42c1&icon_color=2563eb" alt="Sophie's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sophieLe256&layout=compact&theme=transparent&hide_border=true&title_color=6f42c1" alt="Sophie's top languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sophieLe256&theme=github" alt="Sophie's GitHub statistics" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sophieLe256&theme=github" alt="Sophie's top languages" />
 </div>
 
 ---
