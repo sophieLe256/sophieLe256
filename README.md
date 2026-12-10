@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:5B2A86,50:2563EB,100:0EA5E9&section=header&text=Sophie%20Le&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Cloud%20%26%20Application%20Modernization&descAlignY=58&descSize=16" alt="Sophie Le profile banner" />
+<img width="100%" src="assets/profile-banner.svg" alt="Sophie Le — Full-Stack Developer | Cloud &amp; Application Modernization" />
 
 <div align="center">
   <img src="https://avatars.githubusercontent.com/u/102685323?v=4" width="145" alt="Sophie Le" />
@@ -103,4 +103,4 @@ President's List · Dean's List · STEM Scholar
   <sub>Full-stack development · Cloud engineering · Application modernization · AI systems</sub>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:5B2A86,50:2563EB,100:0EA5E9&section=footer" alt="" />
+<img width="100%" src="assets/profile-footer.svg" alt="" />
